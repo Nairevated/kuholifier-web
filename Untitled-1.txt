@@ -1,0 +1,14 @@
+Table name: predictions
+Columns:
+    predictionID,,
+    latitude,
+    longitude,
+    captured_at,
+    UID,
+    location_id,
+    snail_type
+
+    "bootstrap": Layouts
+    "react-hot-toast": Notification
+    "sweetalert2": Confirmation
+    "@supabase/supabase-js"
